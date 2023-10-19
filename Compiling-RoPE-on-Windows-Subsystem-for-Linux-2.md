@@ -1,0 +1,43 @@
+Installation - Notes from Dimitris
+------------
+1. Download and install WSL2 and Ubuntu 22.04 distro
+2. Download and install Visual Studio Code (on Windows) and follow instructions to enable WSL development
+   https://code.visualstudio.com/docs/cpp/config-wsl
+3. Install dependencies coding dependencies:
+   - sudo apt-get install git cmake make build-essentials gdb / Is it build-essential???
+   - sudo apt-get install ninja-build
+4. Install meson:
+   - Create a python3 virtual environment inside the rope code directory
+   - python -m venv venv
+   - venv/bin/pip install meson
+   - ln -s venv/bin/meson meson
+   - ./meson --help
+5. Install RoPE dependencies
+   - Install gemmi
+     - git clone https://github.com/project-gemmi/gemmi.git
+     - cd gemmi
+     - cmake .
+     - sudo make install
+   - Install nlohmann-json (very slow ~ 1h)
+     - git clone https://github.com/nlohmann/json.git
+     - cd json
+     - cmake .
+     - sudo make install
+   - Install remaining dependencies
+     - sudo apt-get install libglm-dev libglew-dev libcurlpp-dev libsdl2-dev libsdl2-image-dev libfftw3-dev libboost-all-dev
+
+
+Development
+-----------
+- Configure a build directory
+  - cd ./rope (containts meson.build file)
+  - mkdir -p ../build/linux/debug
+  - ../meson ../build/linux/debug --buildtype=debug
+  - ninja -C ../build/linux/debug
+- After compilation, copy assets
+  - sudo mkdir -p /usr/local/share/vagabond
+  - sudo cp -r assets /usr/local/share/vagabond
+
+To compile: ninja -C ../build/linux/debug
+To reconfigure build: ../meson ../build/linux/debug --reconfigure
+To clear meson cache (checking for deps): ../meson setup ../build/linux/debug --clearcache
