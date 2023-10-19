@@ -2,7 +2,7 @@
 These notes are provided as guidance for creating a development environment and compiling RoPE under WSL2 on Windows 11. 
 The instructions _should_ also work for Windows 10, but your mileage may vary...
 
-In order to benefit from near-native Linux performance, make sure that you clone the RoPE repository and create your development environment under the WSL2 filesystem (i.e. `~/...`) and _**not**_ under the Windows filesystem (i.e. `/mnt/c/...`). 
+In order to benefit from near-native Linux performance, make sure that you clone the RoPE repository and create your development environment under the WSL2 filesystem (i.e. `~/...`) and _**not**_ under the Windows filesystem (i.e. `/mnt/c/...`). This is because WSL2 uses the 9P protocol to access the Windows drives, which is _very slow_ compared to native NTFS (what Windows uses to access the same drives) or ext4 (the virtual disks used natively by WSL2).
 
 # Installation
 1. Download and install WSL2 and Ubuntu 22.04 distro
