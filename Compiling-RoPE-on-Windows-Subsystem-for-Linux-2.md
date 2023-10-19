@@ -39,5 +39,7 @@ Development
   - `sudo cp -r assets /usr/local/share/vagabond`
 
 To compile: `ninja -C ../build/linux/debug`
+
 To reconfigure build: `../meson ../build/linux/debug --reconfigure`
+
 To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
