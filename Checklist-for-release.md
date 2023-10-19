@@ -57,16 +57,18 @@ Many of these things will only work on Helen's computer.
 
 - log onto
 - Go to ~/flatpak/
-- If you’re compiling the final version, check rope.yaml for —buildtype=release
-- If you’re compiling a test version, make sure it is pointing to the right branch
+- If you’re compiling the final version, check rope.yaml for `--buildtype=release`
+- If you’re compiling a test version, make sure it is pointing to the right branch, tag if not
 - make sure any new libraries are up to date in rope.yaml and corresponding json in shared-libs
 - go to /tmp and delete rope_build
 - flatpak-builder -v --force-clean rope_build ~/flatpak/rope.yaml #buildme
 - (If this fails you may need to delete .flatpak_builder altogether)
-- sudo flatpak-builder --repo=rope.repo --force-clean rope_build ~/flatpak/rope.yaml #repome
-- sudo flatpak build-bundle rope.repo rope.flatpak uk.co.hginn.rope #bundleme
-- Check install: sudo flatpak install rope.flatpak #installme; 
-- and test version (needs GUI) using flatpak run uk.co.hginn.rope;
+- `sudo flatpak-builder --repo=rope.repo --force-clean rope_build ~/flatpak/rope.yaml #repome`
+- `sudo flatpak build-bundle rope.repo rope.flatpak uk.co.hginn.rope #bundleme`
+- Check install: `sudo flatpak install rope.flatpak #installme`; 
+- and test version (needs GUI) using `flatpak run uk.co.hginn.rope`;
+- in the case of needing to debug,
+  * in order to export Debug symbols, run `sudo flatpak-builder --force-clean --install rope_build ~/flatpak/rope.yaml`
 - Rename rope.flatpak to include the version number
 - update install.php to change the two instances of the version number in the Ubuntu section.
 - Upload the fixed install.php and flatpak to
