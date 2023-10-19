@@ -38,7 +38,7 @@ The instructions _should_ also work for Windows 10, but your mileage may vary...
   - `ninja -C ../build/linux/debug`
 - Repeat the above but create a release build (using `meson --buildtype=release`)
 - (Optional) Create an additional sanitize build
-  `../meson -Dcpp_args="-fsanitize=address" -Dc_args="-fsanitize=address" -Dcpp_link_args="-fsanitize=address" -Dc_link_args="-fsanitize=address"`
+  - `../meson -Dcpp_args="-fsanitize=address" -Dc_args="-fsanitize=address" -Dcpp_link_args="-fsanitize=address" -Dc_link_args="-fsanitize=address"`
 - After compilation, copy assets
   - `sudo mkdir -p /usr/local/share/vagabond`
   - `sudo cp -r assets /usr/local/share/vagabond`
