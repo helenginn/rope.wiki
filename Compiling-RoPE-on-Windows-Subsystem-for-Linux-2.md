@@ -48,10 +48,11 @@ The final folder structure should look something like this:
 ```
 rope/ 
 ├─ build/           # The various local builds
-│  ├─ linux/
-│  │  ├─ debug/
-│  │  └─ release/
+│  └─ linux/
+│     ├─ debug/
+│     └─ release/
 ├─ src/             # RoPE source code
+│  └─ ...
 ├─ venv/            # Contains the Python installation of Meson
 ├─ meson            # Symbolic link pointing to ./venv/bin/meson (for easy access)
 └─ rope_env.sh      # Aliases for quickly switching between the debug/release builds
