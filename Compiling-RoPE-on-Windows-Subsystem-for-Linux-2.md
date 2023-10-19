@@ -48,6 +48,17 @@ The instructions _should_ also work for Windows 10, but your mileage may vary...
 - To reconfigure build: `../meson ../build/linux/debug --reconfigure`
 - To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
 
+# Aliases
+Optionally, you can create a shell script to provide aliases for the different debug/release executables.
+```sh
+export ROPE_DIR=/path/to/rope/directory  # change this with the appropriate path for your system
+alias vagabond.gui_dev=$ROPE_DIR/build/linux/debug/vagabond.gui
+alias rope_dev=$ROPE_DIR/build/linux/debug/rope
+alias vagabond.gui=$ROPE_DIR/build/linux/release/vagabond.gui
+alias rope=$ROPE_DIR/build/linux/release/rope
+```
+Remember to source that file before you do any work (`source ./rope_env.sh`), or add these commands to your `~/.bashrc` file to be loaded automatically.
+
 # Directory structure
 The final directory structure should look something like this:
 ```
