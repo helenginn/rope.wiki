@@ -50,7 +50,7 @@ The instructions _should_ also work for Windows 10, but your mileage may vary...
 
 # Aliases
 Optionally, you can create a shell script to provide aliases for the different debug/release executables.
-```sh
+```sh, rope_env.sh
 export ROPE_DIR=/path/to/rope/directory  # change this with the appropriate path for your system
 alias vagabond.gui_dev=$ROPE_DIR/build/linux/debug/vagabond.gui
 alias rope_dev=$ROPE_DIR/build/linux/debug/rope
