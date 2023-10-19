@@ -1,4 +1,4 @@
-# Prerequisites
+# Introduction
 These notes are provided as guidance for creating a development environment and compiling RoPE under WSL2 on Windows 11. 
 The instructions _should_ also work for Windows 10, but your mileage may vary...
 
