@@ -34,7 +34,7 @@ In order to benefit from near-native Linux performance, make sure that you clone
 
 # Development
 - Configure a debug build directory
-  - `cd ./rope (containts meson.build file)`
+  - `cd ./rope` (containts meson.build file)
   - `mkdir -p ../build/linux/debug`
   - `../meson ../build/linux/debug --buildtype=debug`
   - `ninja -C ../build/linux/debug`
