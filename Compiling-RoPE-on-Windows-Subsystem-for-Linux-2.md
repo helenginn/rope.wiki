@@ -2,7 +2,7 @@
 These notes are provided as guidance for creating a development environment and compiling RoPE under WSL2 on Windows 11. 
 The instructions _should_ also work for Windows 10, but your mileage may vary...
 
-# Installation - Notes from Dimitris
+# Installation
 1. Download and install WSL2 and Ubuntu 22.04 distro
 2. Download and install Visual Studio Code (on Windows) and follow instructions to enable WSL development
    https://code.visualstudio.com/docs/cpp/config-wsl
