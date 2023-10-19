@@ -51,7 +51,7 @@ In order to benefit from near-native Linux performance, make sure that you clone
 - To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
 
 # Aliases
-Optionally, you can create a shell script to provide aliases for the different debug/release executables.
+Optionally, you can create a shell script (`rope_env.sh`) to provide aliases for the different debug/release executables.
 ```sh, rope_env.sh
 export ROPE_DIR=/path/to/rope/directory  # change this with the appropriate path for your system
 alias vagabond.gui_dev=$ROPE_DIR/build/linux/debug/vagabond.gui
