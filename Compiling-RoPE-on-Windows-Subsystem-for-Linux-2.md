@@ -1,5 +1,8 @@
-Installation - Notes from Dimitris
-------------
+# Prerequisites
+These notes are provided as guidance for creating a development environment and compiling RoPE under WSL2 on Windows 11. 
+The instructions _should_ also work for Windows 10, but your mileage may vary...
+
+# Installation - Notes from Dimitris
 1. Download and install WSL2 and Ubuntu 22.04 distro
 2. Download and install Visual Studio Code (on Windows) and follow instructions to enable WSL development
    https://code.visualstudio.com/docs/cpp/config-wsl
@@ -27,8 +30,7 @@ Installation - Notes from Dimitris
      - `sudo apt-get install libglm-dev libglew-dev libcurlpp-dev libsdl2-dev libsdl2-image-dev libfftw3-dev libboost-all-dev`
 
 
-Development
------------
+# Development
 - Configure a build directory
   - `cd ./rope (containts meson.build file)`
   - `mkdir -p ../build/linux/debug`
@@ -38,13 +40,13 @@ Development
   - `sudo mkdir -p /usr/local/share/vagabond`
   - `sudo cp -r assets /usr/local/share/vagabond`
 
-To compile: `ninja -C ../build/linux/debug`
+## Quick commands
+- To compile: `ninja -C ../build/linux/debug`
+- To reconfigure build: `../meson ../build/linux/debug --reconfigure`
+- To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
 
-To reconfigure build: `../meson ../build/linux/debug --reconfigure`
-
-To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
-
-The final folder structure should look something like this:
+# Directory structure
+The final directory structure should look something like this:
 ```
 rope/ 
 ├─ build/           # The various local builds
