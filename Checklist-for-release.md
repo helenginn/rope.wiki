@@ -67,11 +67,11 @@ Many of these things will only work on Helen's computer.
 - `sudo flatpak build-bundle rope.repo rope.flatpak uk.co.hginn.rope #bundleme`
 - Check install: `sudo flatpak install rope.flatpak #installme`; 
 - and test version (needs GUI) using `flatpak run uk.co.hginn.rope`;
-- in the case of needing to debug, [incomplete instructions]
+- in the case of needing to debug, ignore other online instructions.
   * in order to export Debug symbols, skip the repo stage.
   * firstly uninstall existing rope: `sudo flatpak uninstall uk.co.hginn.rope`
   * Run `sudo flatpak-builder --force-clean --install rope_build ~/flatpak/rope.yaml` to directly install
-  * Open flatpak in development: `flatpak run --command=sh --devel uk.co.hginn.rope`
+  * Open flatpak in development: `flatpak-builder --run rope_build ~/flatpak/rope.yaml sh`
 - Rename rope.flatpak to include the version number
 - update install.php to change the two instances of the version number in the Ubuntu section.
 - Upload the fixed install.php and flatpak to
