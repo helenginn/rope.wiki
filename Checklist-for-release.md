@@ -69,6 +69,7 @@ Many of these things will only work on Helen's computer.
 - and test version (needs GUI) using `flatpak run uk.co.hginn.rope`;
 - in the case of needing to debug, ignore other online instructions.
   * in order to export Debug symbols, skip the repo stage.
+  * modify `rope.yaml` to compile `--buildtype=debug`.
   * firstly uninstall existing rope: `sudo flatpak uninstall uk.co.hginn.rope`
   * Run `sudo flatpak-builder --force-clean --install rope_build ~/flatpak/rope.yaml` to directly install
   * Open flatpak in development: `flatpak-builder --run rope_build ~/flatpak/rope.yaml sh`
