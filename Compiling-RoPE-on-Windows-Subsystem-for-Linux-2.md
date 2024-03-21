@@ -48,7 +48,7 @@ In order to benefit from near-native Linux performance, make sure that you clone
 ## Quick commands
 - To compile: `ninja -C ../build/linux/debug`
 - To reconfigure build: `../meson ../build/linux/debug --reconfigure`
-- To clear meson cache (checking for deps): `../meson setup ../build/linux/debug --clearcache`
+- To clear meson cache (checking for deps): `../meson configure ../build/linux/debug --clearcache`
 
 # Aliases
 Optionally, you can create a shell script (`rope_env.sh`) to provide aliases for the different debug/release executables.
