@@ -46,6 +46,8 @@ In order to benefit from near-native Linux performance, make sure that you clone
   - In case the installation fails, you can manually copy the assets over
     - `sudo mkdir -p /usr/local/share/vagabond`
     - `sudo cp -r assets /usr/local/share/vagabond`
+    - `sudo rm -r /usr/local/share/vagabond/assets/shaders`
+    - `sudo mv /usr/local/share/vagabond/assets/shaders_450 /usr/local/share/vagabond/assets/shaders`
 
 ## Quick commands
 - To compile: `ninja -C ../build/linux/debug`
