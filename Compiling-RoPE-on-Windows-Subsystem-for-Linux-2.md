@@ -41,9 +41,11 @@ In order to benefit from near-native Linux performance, make sure that you clone
 - Repeat the above but create a release build (using `meson --buildtype=release`)
 - (Optional) Create an additional sanitize build
   - `../meson -Dcpp_args="-fsanitize=address" -Dc_args="-fsanitize=address" -Dcpp_link_args="-fsanitize=address" -Dc_link_args="-fsanitize=address"`
-- After compilation, copy assets
-  - `sudo mkdir -p /usr/local/share/vagabond`
-  - `sudo cp -r assets /usr/local/share/vagabond`
+- After compilation, install the build
+  - `ninja -C ../build/linux/debug install`
+  - In case the installation fails, you can manually copy the assets over
+    - `sudo mkdir -p /usr/local/share/vagabond`
+    - `sudo cp -r assets /usr/local/share/vagabond`
 
 ## Quick commands
 - To compile: `ninja -C ../build/linux/debug`
