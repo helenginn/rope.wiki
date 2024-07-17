@@ -13,8 +13,9 @@ Many of these things will only work on Helen's computer.
 - commit all code to the working branch
 - update master branch to last commit
 - establish a change log from commits for this tag.
-- check Mac OS X app.
-- check web application.
+  * check Mac OS X app.
+  * check web application.
+  * check Linux application.
 - choose a new version tag and mark the commit.
 - update meson.build to make note of the new version tag.
 - Mailing list announcement
