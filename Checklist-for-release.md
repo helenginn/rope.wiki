@@ -11,13 +11,15 @@ Many of these things will only work on Helen's computer.
 - check issues for any outstanding issues which must be completed before release
 - ensure contents of local shared data match the assets in the repository 
 - commit all code to the working branch
-- update master branch to last commit
+- choose new version tag.
 - establish a change log from commits for this tag.
+- update meson.build to make note of the new version tag.
   * check Mac OS X app.
   * check web application.
   * check Linux application.
-- choose a new version tag and mark the commit.
-- update meson.build to make note of the new version tag.
+When happy,
+- update master branch to last commit
+- choose the new version tag and mark the commit.
 - Mailing list announcement
 
 # Mac OS X
