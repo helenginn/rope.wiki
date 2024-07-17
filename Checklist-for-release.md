@@ -15,7 +15,8 @@ Many of these things will only work on Helen's computer.
 - establish a change log from commits for this tag.
 - check Mac OS X app.
 - check web application.
-- choose a new version tag and mark the commit
+- choose a new version tag and mark the commit.
+- update meson.build to make note of the new version tag.
 - Mailing list announcement
 
 # Mac OS X
