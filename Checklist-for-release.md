@@ -30,7 +30,7 @@ When happy,
 * Copy libraries over
 * Edit fixit.h to include the install_name_tool entry for that library
 * check new libraries for additional dependencies and fix if needed
-* copy in any new assets into Resources
+* copy in any new assets into Resources _and make sure shaders_450 becomes shaders_
 - run ~/package_rope.sh, which will
 	* removes list of existing projects
 	* zips up current version into Rope.app.zip
