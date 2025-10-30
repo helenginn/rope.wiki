@@ -1,5 +1,5 @@
 >[!Note]
->Superseded by the [RoPE compilation instructions] on Oct. 30, 2025.
+>Superseded by the [RoPE compilation instructions](https://github.com/helenginn/rope/wiki/RoPE-Compilation) on Oct. 30, 2025.
 
 # Introduction
 These notes are provided as guidance for creating a development environment and compiling RoPE under WSL2 on Windows 11. 
