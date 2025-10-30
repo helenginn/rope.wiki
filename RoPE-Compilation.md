@@ -53,7 +53,6 @@ In order to benefit from a near-native Linux performance, make sure that you clo
       - `brew install glm glew curlpp sdl2 sdl2-image fftw boost`
 
 # Development
-## Configure a debug build directory:
   - Go to the RoPE source code; it should contain a `meson.build` file. (You can look for it using `find meson.build` from inside the directory.)
     - `cd <...>/rope/rope` # adjust the full filepath as needed
   - `mkdir -p ../build/{linux,macos}/debug` # you can adjust the path for the appropriate OS: "linux" or "macos". For the rest of this section, "linux" will be used.
@@ -79,7 +78,7 @@ In order to benefit from a near-native Linux performance, make sure that you clo
   - To reconfigure build: `../meson ../build/linux/debug --reconfigure`
   - To clear meson cache (checking for deps): `../meson configure ../build/linux/debug --clearcache`
 
-## Aliases
+# Alias
 Optionally, you can create a shell script (`rope_env.sh`) to provide aliases for the different debug/release executables.
 ```sh, rope_env.sh
 export ROPE_DIR=<PARENT_DIR>  # change this with the appropriate path for the RoPE parent directory on your system
